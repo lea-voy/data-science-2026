@@ -511,8 +511,13 @@ df_data |>
 - What *overall* trend do you see between `SE` and population? Why might
   this trend exist?
   - There seems to be an overall negative correlation between income
-    standard error and population. This could potentially be because
-    there tends to be less error with larger sample sizes
+    standard error and population.
+  - This could potentially be because there tends to be less error with
+    larger sample sizes\*\*
+    - \*\*While a larger population doesn’t *directly* lead to a larger
+      sample size, if the Census Bureau were to collect a sample
+      proportional to population size (such as ~20% or something), then
+      the sample size *would* increase with larger populations
 - What does this *overall* trend tell you about the relative ease of
   studying small vs large counties?
   - It seems that larger counties are easier to study because they allow
